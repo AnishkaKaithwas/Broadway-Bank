@@ -1,0 +1,46 @@
+[
+    {
+        "name": "marry jason",
+        "age": 18,
+        "phoneno": "1234876509",
+        "email": "marry@gmail.com",
+        "pin": 1234,
+        "accountno": "39Y54MGW",
+        "balance": 5013,
+        "last_login": "2026-02-23 13:18:00.290082",
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 10000,
+                "time": "2026-02-23 13:20:14.775721"
+            },
+            {
+                "type": "Withdraw",
+                "amount": 4987,
+                "time": "2026-02-23 13:20:31.001768"
+            }
+        ]
+    },
+    {
+        "name": "Arzon Adison",
+        "age": 19,
+        "phoneno": "9876543219",
+        "email": "Arzon@gmail.com",
+        "pin": 9876,
+        "accountno": "HC9N5GL2",
+        "balance": 898,
+        "last_login": "2026-02-23 13:34:54.896873",
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 987,
+                "time": "2026-02-23 13:36:58.802545"
+            },
+            {
+                "type": "Withdraw",
+                "amount": 89,
+                "time": "2026-02-23 13:37:35.567930"
+            }
+        ]
+    }
+]
